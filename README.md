@@ -4,7 +4,7 @@ Next.js council site with member portal, Better Auth, calendar feeds, and dues.
 
 ## Setup
 
-Requires **Node 24** (`lts/krypton`, see `.nvmrc`). Native modules (`better-sqlite3`) must match your active Node version.
+Requires **Node 26** (`lts/lithium`, see `.nvmrc`). Native modules (`better-sqlite3`) must match your active Node version.
 
 ```bash
 cp .env.example .env
@@ -90,7 +90,7 @@ Use your machine’s IP (check server logs if unsure). For member login from the
 
 ## Docker
 
-Uses `node:krypton-alpine` (Node 24 / `lts/krypton`). Native modules such as `better-sqlite3` are compiled in the build stage.
+Uses `node:lithium-alpine` (Node 26 / `lts/lithium`). Native modules such as `better-sqlite3` are compiled in the build stage.
 
 ```bash
 docker compose up --build
